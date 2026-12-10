@@ -1,0 +1,8 @@
+/backend/.venv
+/backend/app/api/__pycache__
+/backend/alembic/versions/__pycache__
+/backend/app/models/__pycache__
+backend/.env
+.vscode/launch.json
+.vscode/settings.json
+.vscode/tasks.json
